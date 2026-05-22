@@ -1,0 +1,12 @@
+name = "agentpki-botdef-reference"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+workers_dev = true
+
+# Not meant to be hosted as a public Worker — fork this repo and deploy to
+# your own Cloudflare account or adapt the middleware.ts into your existing
+# bot-defense stack.
+
+[vars]
+ORIGIN_URL = "https://example.com"
+VERIFIER_URL = "https://verify.agentpki.dev/v1/verify"

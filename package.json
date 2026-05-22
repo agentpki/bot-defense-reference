@@ -1,0 +1,17 @@
+{
+  "name": "@agentpki/bot-defense-reference",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "description": "Drop-in Cloudflare Workers middleware showing how bot-defense vendors integrate AgentPKI into their existing decision pipelines.",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "wrangler dev",
+    "release": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251101.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^3.95.0"
+  }
+}
